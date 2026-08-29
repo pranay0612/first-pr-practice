@@ -10,7 +10,7 @@ python word_counter.py path/to/file.txt
 
 It will print the word count to stdout.
 
-## Runing tests
+## Running tests
 
 ```bash
 python -m pytest
